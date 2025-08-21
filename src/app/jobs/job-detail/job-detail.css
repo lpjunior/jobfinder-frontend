@@ -1,0 +1,61 @@
+.container {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.job-detail-card {
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.back-button {
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.job-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.job-subtitle {
+  font-size: 1rem;
+  color: #666;
+}
+
+.job-content {
+  margin-top: 1rem;
+}
+
+.job-description {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.badge.remoto {
+  background-color: #1976d2;
+}
+
+.badge.presencial {
+  background-color: #43a047;
+}
+
+.badge.hibrido {
+  background-color: #f9a825;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}

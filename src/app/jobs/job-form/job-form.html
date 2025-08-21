@@ -1,0 +1,47 @@
+<div class="form-container">
+  <button mat-button color="primary" (click)="goBack()" class="back-button">
+    ← Voltar para a lista
+  </button>
+
+  <h2>Nova Vaga</h2>
+  <form [formGroup]="jobForm" (ngSubmit)="onSubmit()">
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Título</mat-label>
+      <input matInput formControlName="title" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Descrição</mat-label>
+      <textarea matInput formControlName="description" rows="4" required></textarea>
+    </mat-form-field>
+
+    <div class="row">
+      <mat-form-field appearance="fill" class="half-width">
+        <mat-label>Empresa</mat-label>
+        <input matInput formControlName="company" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="half-width">
+        <mat-label>Localização</mat-label>
+        <input matInput formControlName="location" required />
+      </mat-form-field>
+    </div>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Tipo</mat-label>
+      <mat-select formControlName="type" required>
+        <mat-option value="REMOTO">Remoto</mat-option>
+        <mat-option value="PRESENCIAL">Presencial</mat-option>
+        <mat-option value="HIBRIDO">Híbrido</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <form [formGroup]="jobForm" (ngSubmit)="onSubmit()">
+      <button mat-raised-button color="primary" type="submit" [disabled]="!jobForm.valid">
+        {{ isEditMode ? 'Atualizar Vaga' : 'Cadastrar Vaga' }}
+      </button>
+    </form>
+
+  </form>
+</div>

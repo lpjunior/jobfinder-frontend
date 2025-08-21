@@ -1,0 +1,42 @@
+.container {
+  max-width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.job-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.job-card {
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.job-card:hover {
+  transform: scale(1.01);
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.badge.remoto {
+  background-color: #1976d2;
+}
+
+.badge.presencial {
+  background-color: #43a047;
+}
+
+.badge.hibrido {
+  background-color: #f9a825;
+}
